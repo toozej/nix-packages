@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "10raapy7ppyqxb88favlnxmmkrz42g1jpw0ifzl00in8l8d6rlwv";
-    x86_64-linux = "1x638fgdilbcxhx8qq79qaxz64v2nvvpr6p9pxyy4nww91c22cd9";
-    armv7l-linux = "1chh509vgj32dcadxbzdpj0wppy57p2s73sdkwklywdxj66vq8af";
-    aarch64-linux = "1yyf4c89s549lhbx1iigkhanxm4klpfjq24l5a6a0hc2ykqmvyq9";
-    x86_64-darwin = "1f2nq4va50as5gcsz1sd4x6wiv6k6xnh9vccyi2w9wh6g4938ghv";
-    aarch64-darwin = "0ribhibpd0ipsrg3l6mh5clbcx615d395mchzg5mp8cx30saph45";
+    i686-linux = "15hnvjj41qbca6fwn06i4v5rrz83ll635n8rlm4awz9rs31vvf88";
+    x86_64-linux = "1zv2h19il6hq6zxgbxk18kwzzi9vplpy2i5zigyy8v5gszlkssh5";
+    armv7l-linux = "0a9dllg6bjjgclnlfvnpzpv3ksgilpyj59nj6imq7w6zmwy1z739";
+    aarch64-linux = "14iqa2vqa0lxr3jdg1nbhpqkyicqg6fm15sr3crr0zlvhi99bydp";
+    x86_64-darwin = "03divnhg4j9bsaz0zqvzl6qbd060dw9nlkq3mai0y9fgaxdqnz1k";
+    aarch64-darwin = "0czyzp6qbx06h6w6qwsbzhh8kd1vmsr60mcfx6vh1qnas7nn39b0";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.1.22/go-castctl_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.1.22/go-castctl_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.1.22/go-castctl_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.1.22/go-castctl_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.1.22/go-castctl_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.1.22/go-castctl_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.2.0/go-castctl_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.2.0/go-castctl_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.2.0/go-castctl_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.2.0/go-castctl_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.2.0/go-castctl_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-castctl/v0.2.0/go-castctl_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "go-castctl";
-  version = "0.1.22";
+  version = "0.2.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
