@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "12xvfwvsafz61nrdybpdib4qdgvwb5jvcvda5vm7g32gcaqkv6k1";
-    x86_64-linux = "0k3zg34pidrdz4maxg6qp7f4f01rw0gb9kx9b1d5g1r7l5vs7jbq";
-    armv7l-linux = "0vbvxabjg3ljmws88mq6603fn62hqpdnhxhnai3229xchzkx046d";
-    aarch64-linux = "15jph28jrv1xs4770ddrgzqzidwa0si0q9immkzk5m3wl5hfpmx2";
-    x86_64-darwin = "07kkfgyhxj1ms91l7icfgx7rwg3ivxa824wicch92xvlhfcld1sh";
-    aarch64-darwin = "1iv8pxh9yif1v72gwdwdysv01a8y10s7mcvhqkw7wzxsm38d0ivn";
+    i686-linux = "0ggn5c7v7r641n3z29cap06cyyfnkz35v7vh8jrl0m5vaffydsfx";
+    x86_64-linux = "0k8a8yx5150y9bbx3f1hf27v7jc8fmw99ia1sc8q8f7z12wvb737";
+    armv7l-linux = "0l7wzblyx0w2i3msdv6x1kywzlki68afy6lmad0dalxy3a569si2";
+    aarch64-linux = "1gr2bmji7a82vm9zkc1bs6sv3k6jc5x08dkkqgf84bjqin95ip5x";
+    x86_64-darwin = "1ihgpj9hqrnaarn5vfap1lq3chy76qwpmz9gpz95sskaq3icjlsv";
+    aarch64-darwin = "0iiz3jjskp7pbchpkfmmqnb14kgcq2rvhixjvh4sh8yfs6ad9dfv";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.0.15/notes-courier_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.0.15/notes-courier_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.0.15/notes-courier_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.0.15/notes-courier_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.0.15/notes-courier_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.0.15/notes-courier_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.1.0/notes-courier_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.1.0/notes-courier_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.1.0/notes-courier_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.1.0/notes-courier_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.1.0/notes-courier_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/notes-courier/v1.1.0/notes-courier_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "notes-courier";
-  version = "1.0.15";
+  version = "1.1.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
