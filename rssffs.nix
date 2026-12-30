@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "1w0vbh79wkr98616y9c0wrxy2y4vm4zbmvxsgvwrj9g1y9iazrfs";
-    x86_64-linux = "1nhizz6gjqmyfpsw58yjqnyiqgzn1bq386xk4y5602nl2ay7swmr";
-    armv7l-linux = "0j7lsg29hfrrm3k4gk2zjdrhb7bqsjzxcg34j03z9csxizpx5d38";
-    aarch64-linux = "02218k5dmki7bjwkyi14bn47w5m36n8a8nxm7asw0wdnkw8a6xw9";
-    x86_64-darwin = "195bbi68ix3djq71p3wyb0x5ag2k174yhy78gc95p55kr75q5l3m";
-    aarch64-darwin = "0wc7idvqcl8yz7l0x0m7zcyvi1c9qd4drz7b6lz22c69p2vjjvhy";
+    i686-linux = "0i19c4a4waavl0n9203q4b6jj8dibaqvs7bfz5b2pbrr1nwr3raw";
+    x86_64-linux = "1x9bara10kxdzic1jj3926b5zkp652wf1xwr7v4mjzzqm3vj9n8z";
+    armv7l-linux = "1hb62w9vnlv54bar6ipifamvxlifrzqsf4lar0ryas90cgripr78";
+    aarch64-linux = "00baqvrvr50nxh8728n1n1vbw2nm8d6ga244yswa6xcw3da8093b";
+    x86_64-darwin = "0czxmxhf2v5yfwghl2iz37siw3cj1058khsqwj98rv4m7ps3a5df";
+    aarch64-darwin = "02fz0h357n446dgl49kc582wcxi8k6apmx2j29yj875yw23frb2c";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.5.18/RSSFFS_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.5.18/RSSFFS_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.5.18/RSSFFS_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.5.18/RSSFFS_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.5.18/RSSFFS_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.5.18/RSSFFS_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.6.0/RSSFFS_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.6.0/RSSFFS_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.6.0/RSSFFS_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.6.0/RSSFFS_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.6.0/RSSFFS_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/RSSFFS/v1.6.0/RSSFFS_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "rssffs";
-  version = "1.5.18";
+  version = "1.6.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
