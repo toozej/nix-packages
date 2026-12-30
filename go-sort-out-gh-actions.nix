@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "1h7g454q38mymvb8qd7s0wkh9zzhgv3nl9bhvrcas94l56v83g22";
-    x86_64-linux = "0xwqbkc12bwjpi43jsx6jhxbdrj8lhwfl7y7fanhhmx4swlxf7bx";
-    armv7l-linux = "05jdvhgw3psrwzi4d79h7lsyvdqb3iy2y1m8a3wh5ilvw4g5mnjf";
-    aarch64-linux = "0n0sqg1zzyjgfrlkvywkn525rnxdyinv3ba4ma37azkasbjqxdy9";
-    x86_64-darwin = "0r8v8fcy0f6vypqabiw4jwnvrnzwqlln7wn7nrvqzq5v1f1wrk00";
-    aarch64-darwin = "0i4vzz0r84075jp8f6sgkzz8czy8i29661vxmdind15nms8iqqml";
+    i686-linux = "1zh6cligr56yhjacak9w8x8sy4p1p95r9cylh7mkkyh9ps528bnw";
+    x86_64-linux = "1x49qkc1q5qv8nd1sr077p4w7zclnbsznxq8w309nfkdr26rxdla";
+    armv7l-linux = "1lhdjrc7vh626yrgnwdx4rklznij6flmwpmjn44v0wbagv4rhyih";
+    aarch64-linux = "0lqp51i657zly1rixqkdpniw1vm45hqpj6xd7dh39w38gym8ba28";
+    x86_64-darwin = "0kdg062nh66fr08zqjwig26yg77yirfph4ff3sagq0mgaj1gihqw";
+    aarch64-darwin = "0fva8h4lb2fnc1mb69zx4lf9b6jgc9cpp5acc0xn5a4ll7k0v714";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.7.18/go-sort-out-gh-actions_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.7.18/go-sort-out-gh-actions_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.7.18/go-sort-out-gh-actions_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.7.18/go-sort-out-gh-actions_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.7.18/go-sort-out-gh-actions_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.7.18/go-sort-out-gh-actions_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.8.0/go-sort-out-gh-actions_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.8.0/go-sort-out-gh-actions_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.8.0/go-sort-out-gh-actions_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.8.0/go-sort-out-gh-actions_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.8.0/go-sort-out-gh-actions_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-sort-out-gh-actions/v1.8.0/go-sort-out-gh-actions_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "go-sort-out-gh-actions";
-  version = "1.7.18";
+  version = "1.8.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
