@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0lpqws8khjwifv0gxrllwi653yilayp6zijizl2z63yw47rwlfsy";
-    x86_64-linux = "11q2fx9ldk1d0d30mprmg874lm735ml0b8qkg5xrvdd3wk4hkzfg";
-    armv7l-linux = "0lkqgcgqxzd8bff9gsxrwhc80gacspis8dikdvb0az7w1pxkd9r5";
-    aarch64-linux = "0wwjhpvg8phpjsfbbwg3c985hylzby2w7i74ryhsa88i6m08mgvm";
-    x86_64-darwin = "11fxihwkyyg78pjc90la1sjb6lb6yh4l2fvkbks9vrj3x7nxp5n8";
-    aarch64-darwin = "0wdm84qck9n2s7c7qkgayphxgkk3z8wn0j9b29jpijfcs1qip0m2";
+    i686-linux = "14aym4gwrd5pq986hc8z3sq0a0npxxjdhj3djcayghnk96lj85dp";
+    x86_64-linux = "1n7s3an57v1d67lbm8zp0114af4yp3y0hvnbzswlhrkbd4r3vnnw";
+    armv7l-linux = "000ip1x7drly4r2k8z3sqqv71pamminwjvjrvd31fq0kz59slvi2";
+    aarch64-linux = "0z0ywddv24z5xiywy6hxba9ig7bl17r7zmgcrg6m6xprz43al196";
+    x86_64-darwin = "17ksyds4rmmiq6zqwk7ddj4zx7spwr4nd7103kh36kika8ybjwp9";
+    aarch64-darwin = "0kvnydnq91bh9s7zyxndaifm0cw0kl5vg5zcd92iin97zg666y0i";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.0.17/go-get-releases_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.0.17/go-get-releases_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.0.17/go-get-releases_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.0.17/go-get-releases_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.0.17/go-get-releases_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.0.17/go-get-releases_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.1.0/go-get-releases_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.1.0/go-get-releases_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.1.0/go-get-releases_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.1.0/go-get-releases_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.1.0/go-get-releases_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-get-releases/v2.1.0/go-get-releases_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "go-get-releases";
-  version = "2.0.17";
+  version = "2.1.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
