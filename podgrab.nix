@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "1ai4qawr2dk4k4cz0l13vk5jqj65bsrdgdbzy9amp3nqwix6k1ck";
-    x86_64-linux = "17j4pjl2y7hxbbs85j6klqgbg1z01fxbpv96f1dm39z5a723v6rv";
-    armv7l-linux = "01ap69alzr7w9xq4lqb8y4hzn9zv2r9dmjff5yi33h3nlqs1kbf0";
-    aarch64-linux = "0xly6m04cckdmfrzk4xlzq868b8h0i7vannjjhkavrgnb4laiibz";
-    x86_64-darwin = "0q2i5p7pzmhv72cibknhhsgs235970ily7k5xgd0z1j58syxf800";
-    aarch64-darwin = "1k7b8jdxbwskwhxls1n09rbls51h78fs2w3iy6vajkg5bvjcgfb0";
+    i686-linux = "1w6h22a2m972f4xb9j9n2x1kzdn2lgnghc4xysv89l4wpnwqp0p5";
+    x86_64-linux = "1xbai4f24s3hkp6y1l2rq0qyrr0a6mg24c8f59cbds7m2fm0hc6z";
+    armv7l-linux = "0qni8d981vg28k9lmarwnfhbzl4qcdshh2zd4wqr09csi8ifn27h";
+    aarch64-linux = "0gnhclg9bwxb1mcc1wdnazjcz9wh1c17f33vk8008bcr3f7f8yhk";
+    x86_64-darwin = "1vsb6ybjvggf30wab6fjr97djafmvzi0hl82bfxqy1ywd0hxyi9y";
+    aarch64-darwin = "0ra96yk8wr7wfp4yqj2yrwd17zwf76ajz2wmzrc8f7h4z0z6gj1m";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.3.17/podgrab_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.3.17/podgrab_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.3.17/podgrab_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.3.17/podgrab_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.3.17/podgrab_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.3.17/podgrab_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.4.0/podgrab_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.4.0/podgrab_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.4.0/podgrab_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.4.0/podgrab_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.4.0/podgrab_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/podgrab/v0.4.0/podgrab_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "podgrab";
-  version = "0.3.17";
+  version = "0.4.0";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
