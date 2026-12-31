@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "13rckvpr189dimynw94x31irksnasw2qm8b7bzb54bh2zmpczhr0";
-    x86_64-linux = "1b9j7rx1zcqz0kfalbkaccqb13jw6jfvwibbb8yr9zly6kqx73s1";
-    armv7l-linux = "16ri2w4cgx8684qw4dpckvjcf6ma6r5zbj0s6lb5qdbvzyqvgrrf";
-    aarch64-linux = "0h0xbr8dax313fi2ykf2is42dyi3mikjrwqd6rwjsgs4lwkyql70";
-    x86_64-darwin = "13mgn0j66z26sgm4bsbl999iiphpprz4j54m2nf9fq9fkvlniyxi";
-    aarch64-darwin = "0w51hmvl3dpa89hhi43n6zd4qaag5kczh16hc30mcryk7b3rxbmg";
+    i686-linux = "0dx8k8qwndk1k60863x887j0m43lkkhhjj8d79k66aqqq5djzsk9";
+    x86_64-linux = "1llyyfk1dvlqa1i3sjsx4yxmy7hhwaz4rm3gdrwr0yrnff3mgc7i";
+    armv7l-linux = "1jlbyz1jzc2q3ga7k3w15j628s4z2f1msac3n80f7fayg5a4bg1d";
+    aarch64-linux = "0ja9kxd93imbkdznyqs60snhhlg7fk6klx4s9jxdpzskc07q66jp";
+    x86_64-darwin = "0mdsppfiv59p36w73sd33i933mw3akaa7z6i73r79fdw2lb94byp";
+    aarch64-darwin = "0kd5p9hbdf1zq2m39vwxfgams3ki47jyxf7q4k7as1gcl69dacfy";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.1/gphotos-lister_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.1/gphotos-lister_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.1/gphotos-lister_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.1/gphotos-lister_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.1/gphotos-lister_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.1/gphotos-lister_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.2/gphotos-lister_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.2/gphotos-lister_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.2/gphotos-lister_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.2/gphotos-lister_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.2/gphotos-lister_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/gphotos-lister/v0.2.2/gphotos-lister_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "gphotos-lister";
-  version = "0.2.1";
+  version = "0.2.2";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
