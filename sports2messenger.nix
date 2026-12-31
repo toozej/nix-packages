@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "1c71ys9078s8lpf7p6jmvaahrviv6qcaihl78a5w6q31bp58iyk1";
-    x86_64-linux = "0ih70n0zihi13y9caf8lzgwsdfdbm27m1miwd4gdzv85hr9jsqjn";
-    armv7l-linux = "1b3qm9jmvqpgp1i3gs0m6s0lwyrwc76jbqqzi8jbm72zw2p860bz";
-    aarch64-linux = "1znz93llv6v5ak14v9hwgyhzgd1f015kxfsx8pxvgl1cc59s7gp7";
-    x86_64-darwin = "17ygjh3z6rdslz7khczfhrxcqp5cy0jckkqbmdk1qbp77kz045bf";
-    aarch64-darwin = "0f1hg0ak946m5dh7ksf79jn6dh3m6s25f86v4qcvvn6rjdfdclwn";
+    i686-linux = "1pchgcs32c2mkjww8a7i96bajd7b12ql6bjcpcacw84vihwmi46j";
+    x86_64-linux = "1lxdxxb22fc2k96fr4rmg9d31nnvw8kx3hq43vmafwvajlj8j32w";
+    armv7l-linux = "1g3q390lsxmhjsigxkzmxjwiiik8nhaghrxa5nx82jivwymad3jm";
+    aarch64-linux = "1fcfk9dy5snks38p22h68901xps70q6v707bzlmk69ncgpmff2hw";
+    x86_64-darwin = "0cpaxfhhw03x05f424ih0y5r58m8ijws1kivxg4zhmp244sqp9sn";
+    aarch64-darwin = "1g40mylvzixfp6qnj4v6ipficgnhr3mp37zzdj50zp6yj89kagjz";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.1/sports2messenger_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.1/sports2messenger_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.1/sports2messenger_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.1/sports2messenger_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.1/sports2messenger_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.1/sports2messenger_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.2/sports2messenger_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.2/sports2messenger_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.2/sports2messenger_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.2/sports2messenger_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.2/sports2messenger_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/sports2messenger/v1.1.2/sports2messenger_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "sports2messenger";
-  version = "1.1.1";
+  version = "1.1.2";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
