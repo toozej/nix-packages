@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "1q9w302d87xkw1il3jqx1nlygizz05kwa6x65yyk7a19dwz29rxm";
-    x86_64-linux = "0b44kd3qqhddrn2jg0zlgilx5aipfki6jqsl98i92ynmnli7qfsr";
-    armv7l-linux = "07ldxn7wgq29k2qqx5hif5fb1y58pmnkk07fm5aq6ap5i6ldwnya";
-    aarch64-linux = "0azxgwvccbz1pc0i81nfhgckavjdn4zp4p912dvd9c10jzwmrjlb";
-    x86_64-darwin = "0hgl0p8q0wb4r2ra6c4hak8fnlqm43dydshmmflkq78cdz9pvzba";
-    aarch64-darwin = "066v1xdwxhsbih6zhp7rhlxfivpi135950x4gzx70b5hmzwv66bh";
+    i686-linux = "18aydpshg83ylh4mx5jqiwl12mqf49rjsfp5hi44p33czy2ankpv";
+    x86_64-linux = "1b2nvijgdrljpjqmbdxlmdh5i4zl9ir80ghy4hi4s15vcmr4vqwb";
+    armv7l-linux = "1f623lb0wqxxbizbysjn26wbb90q5qkr7d5j0h66bj3wlajdan3h";
+    aarch64-linux = "1ahcycn80mxp4gvx32agzqw13q1mg80fdg1c1v6inwykvgpbdxbm";
+    x86_64-darwin = "0yh8bakrf6c1jx6s63ksr0iw5f4ipiknszn94dh733nppdzb73md";
+    aarch64-darwin = "0ra0hpyyb4yj0kgxcl4rp5s19q9awwqsp4rn56w3al3w00jg6f0l";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.0/go-listen_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.0/go-listen_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.0/go-listen_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.0/go-listen_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.0/go-listen_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.0/go-listen_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.1/go-listen_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.1/go-listen_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.1/go-listen_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.1/go-listen_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.1/go-listen_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-listen/v1.5.1/go-listen_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "go-listen";
-  version = "1.5.0";
+  version = "1.5.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
