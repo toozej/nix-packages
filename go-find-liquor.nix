@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0y3al2z9imclsk2dqd5qhp6zy82j8fp69ikfds4y2maxr378cxk3";
-    x86_64-linux = "0srg7ly8rgrijm3klw5kdvgzh5bk4xq7k749y4fs0d55a9x4dl4w";
-    armv7l-linux = "0zd1zw5w6dsfkk6bc8aqzih979g9b4421b4bagdhi1dyfm25zg9i";
-    aarch64-linux = "08pyhf19z7zzglwjswp7d1b292y2b9xnb0lnllqzj32nkx3i0qc4";
-    x86_64-darwin = "0cmhacry5yd6wv3slfnfvkbsh9hxyq2ilmm12h6hbalcwyz9rw77";
-    aarch64-darwin = "02kdzhkxyngbh8wdc7rqv4nbhvlrs69wh2ln30hnh3jq6jvzbabd";
+    i686-linux = "1cylyj7y55a758l07997brs1a3dzw5r5qgaaqypsgn53wd1ys0qj";
+    x86_64-linux = "19hdp2yr03xf9lcc4dypbnlf1nxbspcvkg7a7waha1f39kkwgi0m";
+    armv7l-linux = "074ayn955xdwfvy5hiwk92dnpg7k0m6js42ly68mz2m6xbcsp2rf";
+    aarch64-linux = "0kkhvb31j2ibsfdwk1hhapizl5g02s1nx7wf5mqqyk7l51nirlkq";
+    x86_64-darwin = "04f9xy14b3l62ws47zyyxqymajlas5vsk1s4hbj1qhxqxnk3wlpd";
+    aarch64-darwin = "1d60jkpks2f27i16wymamnb9iy0g78kjk60blhqd4dfr8qi2z18f";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.0/go-find-liquor_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.0/go-find-liquor_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.0/go-find-liquor_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.0/go-find-liquor_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.0/go-find-liquor_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.0/go-find-liquor_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.1/go-find-liquor_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.1/go-find-liquor_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.1/go-find-liquor_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.1/go-find-liquor_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.1/go-find-liquor_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/go-find-liquor/v2.1.1/go-find-liquor_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "go-find-liquor";
-  version = "2.1.0";
+  version = "2.1.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
