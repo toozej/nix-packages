@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0sakq5glpyv58xvpxads3013fms28q3gpgv4z3lnx0rc9sgm9b6s";
-    x86_64-linux = "01xzvf1snrj2k3jfr5sjnydpf56zqlvja8cwzw9y047l93ldaf1r";
-    armv7l-linux = "0f76mhg3ff99cdixvgp5rfyb4y3ydwlly8zf4j47qvblisghv6ns";
-    aarch64-linux = "14mz1y43zc0z9p08fhkg7iwqnxf6kfx4r1jwn1w8cfvxkni6jx0m";
-    x86_64-darwin = "06dq2fnx8a4xkd6kvm2qfi2rgn3kr3wxg3zxm5wwssa4y6plpksq";
-    aarch64-darwin = "00ynbxz7qwfg23g3pqq0wvjg19l4hyq11injrfxwgf2ccjz012lb";
+    i686-linux = "03aphfmqiw8z3bs0c5lpcllyzdrzbdw2vpp98dz15qizcc82fpji";
+    x86_64-linux = "07k8fszsf5vbwz8pcwzh6yrp9svff0ckpbnzmkkgzk4qaxbsn4l0";
+    armv7l-linux = "0c3h0kg9rz3cimqqclaf5a5xh6hlzqs65pjd6y4fbra1ibpmbxiz";
+    aarch64-linux = "119h7qym2rax3i5y700mdmywc30crk4v3vvynahyvgb2s23g6sc2";
+    x86_64-darwin = "00zb0pkvz2hc1w6as0di5cpd9fzxd6gahyb5nfrlsjzn5yarmbhi";
+    aarch64-darwin = "1wsk310s30qzh7yz5kcrljhafybk5xvxwv2gvah7p6fvv17xm9mj";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.0/photos2map_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.0/photos2map_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.0/photos2map_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.0/photos2map_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.0/photos2map_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.0/photos2map_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.1/photos2map_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.1/photos2map_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.1/photos2map_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.1/photos2map_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.1/photos2map_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/photos2map/v1.4.1/photos2map_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "photos2map";
-  version = "1.4.0";
+  version = "1.4.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
