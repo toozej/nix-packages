@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "09j0hi316hj5ak4qhdav9mkn0xps9mr0s57d8n7y1h12zvi71lid";
-    x86_64-linux = "1vmfiij1ky63y5grz0kb0mmqgl4jg6f52nq2a964hyhylnn6xrl8";
-    armv7l-linux = "01fc5nkxiq2y8kb5imhzaqh9xj519b3a3nckm6iz6741a0ssl4an";
-    aarch64-linux = "00jn3wyaj5ac5q5fl5s2x85s3yps6id0lzdjyvz3z8q87inqpcp8";
-    x86_64-darwin = "0iajcq4r4zs9dnnx65jzx4lar9l0gvfdvj7hij9bxplnn4y20rgq";
-    aarch64-darwin = "0x09k8sf1fh833j91wa792n0m49rrg1vv5wsg3dihbd6zkyjgpds";
+    i686-linux = "0dy4v8lb4jxdwzmpdva4hm3khzyl4s1g65frjn156d97ig179iwk";
+    x86_64-linux = "1x5md2hgf7pa3kmq9byxknzbpgz9is3m0044j4r4mvwrgw49mwsz";
+    armv7l-linux = "14bs0g7sg8g95klq1zjfncpbxqmdx0gc44d8qsc9bjpd9rgpvc0n";
+    aarch64-linux = "0iirb28abick5zqrc3p7ak4z74lff4rw3g21wk6qsplvljmbsdgx";
+    x86_64-darwin = "0zwcl7klds3i8gjir1j0q08hrb3yb6xfwp17akv5nryci41yw4h6";
+    aarch64-darwin = "1mslbdsr28v57klz1dy0ilb14wdyks4fhnpx74zyic6ifhspiv7y";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.0/files2prompt_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.0/files2prompt_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.0/files2prompt_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.0/files2prompt_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.0/files2prompt_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.0/files2prompt_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.1/files2prompt_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.1/files2prompt_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.1/files2prompt_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.1/files2prompt_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.1/files2prompt_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/files2prompt/v1.9.1/files2prompt_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "files2prompt";
-  version = "1.9.0";
+  version = "1.9.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
