@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0bmm43bnwky3wwjlky20zwybrjbq5l3yznijzhif7cdjy5m6y7rd";
-    x86_64-linux = "0nkgvi5p35rxzvjcnx1i9a8lwjw2xhviysn4jwzbc44swygv777s";
-    armv7l-linux = "0gidnkcdmp9kk4z643diybrly4r0vjrxlgdplapak7jl66fxfbaq";
-    aarch64-linux = "1vcykjra5y91hvmgxhdciwhrf3hasa53m3g0hj5w0mlzfvz4i4rz";
-    x86_64-darwin = "00qd2m8srsr11q2bgrc9h0r80gfvmvd71y8504dqfy6700hs8i9w";
-    aarch64-darwin = "03xqpkg0fimhad655z8ay6pirb82p83cjjlad50lk0fpdwa032pr";
+    i686-linux = "05lrvz8pn2ndgp3x3cifbncqnv8yjgpswqqnay7ais9aj975k78w";
+    x86_64-linux = "1ysip6snv9gbbwlxr93bxnd5bxqdsky87wb4p5p9i204963389cv";
+    armv7l-linux = "16zq5dn0nl7gm7id881wix4c9qmlc9ffv2vcr1bp8k42lp62fm6k";
+    aarch64-linux = "13b03a6v73drsw0jy3nacpdh4jkr7gn5p297iyn9a44jwsnk1q3q";
+    x86_64-darwin = "02qyc53gkynlcmr429m34g7wc9b51zbvfz3h9hnq9vdpss565xv6";
+    aarch64-darwin = "1jn9bj3d3mmg7f78zllih0sb4r2f82qmic3yvf4z7dhypwqcv907";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.0/trails-completionist_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.0/trails-completionist_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.0/trails-completionist_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.0/trails-completionist_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.0/trails-completionist_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.0/trails-completionist_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.1/trails-completionist_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.1/trails-completionist_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.1/trails-completionist_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.1/trails-completionist_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.1/trails-completionist_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/trails-completionist/v2.5.1/trails-completionist_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "trails-completionist";
-  version = "2.5.0";
+  version = "2.5.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
