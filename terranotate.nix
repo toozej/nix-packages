@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "1nlsylbni7c2wab7ifqs20z8svzfq5xhaa9h93sv5w1m0gvrgzd7";
-    x86_64-linux = "1131zniq4z574hndfwwpq8f2j7wj8nj6lkvjjaqvcfra8idrw7pa";
-    armv7l-linux = "1ghpr2amz9b50k6l34nz522hlaz19c36dhqqxyphgbb84zlqzyhm";
-    aarch64-linux = "1vzprd7jfd7vxbgjrkzk4mzqa2njsm38mfh5a5aqli9jargwj0b9";
-    x86_64-darwin = "0whfvnyw113jgw20y90zi1n57qgf1sri7qkv6cjyq2lnhk6b9s10";
-    aarch64-darwin = "19fx777sjag22ncxjw0c6q9dnk8na69j8izajh33fv2ay7m7awy7";
+    i686-linux = "0gq9y40k05hv4ya6nbiaakmx4n5lfqj7wyjnzn4nikab2fnbhm1w";
+    x86_64-linux = "0bviskx6jwad9gi8nhi050826kplz4qd4my0is78jys86p44blyg";
+    armv7l-linux = "1lj3rgbg53zj76dv31hfimj6sdbnpkzw9b5b216wpfcqzhwc7rx6";
+    aarch64-linux = "0mz192xc4vgw6d8nh14dzm68mb78q88g9iqh7dlr2ydgx5c8d4g3";
+    x86_64-darwin = "1d193nyf39w9kjxi9cqv8sl0i7zz5f6x9c0hnv75iny2697hpzrr";
+    aarch64-darwin = "07ib1b8qwid9mdkhjqm93agj15y73inppgmhp52hwkjz2i830k8i";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.0/terranotate_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.0/terranotate_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.0/terranotate_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.0/terranotate_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.0/terranotate_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.0/terranotate_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.1/terranotate_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.1/terranotate_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.1/terranotate_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.1/terranotate_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.1/terranotate_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/terranotate/v0.5.1/terranotate_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "terranotate";
-  version = "0.5.0";
+  version = "0.5.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
