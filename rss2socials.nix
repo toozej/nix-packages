@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "1skxzqhwb91phvim3s5d9qfmwxcz5309ph8ym2h2n5x8zl7xhyr7";
-    x86_64-linux = "0y9d8dxjzjkcn5c6685lnqd8qr6n4a059nc8jj812m8f2c9av8g1";
-    armv7l-linux = "03943pzf95v7mqvl6am8z3cv7lkxw8lg78c6my7qwzkgv43490ij";
-    aarch64-linux = "0bzjj74zglzdlkkkm4sacbrlx41azk5lqigy7x94b0q4sf475yx2";
-    x86_64-darwin = "13g2jsd79z8z57h283dgn423b3lr2f2r7q3i9s4qn04l8x2cg83j";
-    aarch64-darwin = "1wpkjlascyii20mf2fjslv1xazhcnqfk9r6h335l82ajk698bhzb";
+    i686-linux = "19fg0387gkbk6zi5ar11vkqpgqf6vgi295zfcdiiqlbwiy2kkb3c";
+    x86_64-linux = "1plcm3scslxsyyqy1bi2qs5kg1ich53ixvdlyk14xjjkyyc4kq4l";
+    armv7l-linux = "1pxwsk51mc0frklh5frsp8lb1z8z0cf1br8b4r18fkc5l56wg1bd";
+    aarch64-linux = "1r64wzinspd3dmd3jam0azccpl10yr9z67v0h3nqlm8jd5nwp9d7";
+    x86_64-darwin = "1n98r4jg8garlrxlq9r6vdyyljmcl8sz15zw8l05x397mcajqh8l";
+    aarch64-darwin = "1cs34p35c9fnyzxrxgwcp3wahl88qsrlg17v6szz428h4c7il3ld";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.1/rss2socials_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.1/rss2socials_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.1/rss2socials_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.1/rss2socials_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.1/rss2socials_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.1/rss2socials_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.2/rss2socials_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.2/rss2socials_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.2/rss2socials_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.2/rss2socials_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.2/rss2socials_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/rss2socials/v0.1.2/rss2socials_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "rss2socials";
-  version = "0.1.1";
+  version = "0.1.2";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
