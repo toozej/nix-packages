@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0h99xirrn1ranm8z6lk39sp8cmwc4g9msr7s4b8wbfbk2ai8mg1m";
-    x86_64-linux = "02q304hx4fnkm61hb6zvajwwdfmdcpv90h8r43qpcdc3gqa79q2a";
-    armv7l-linux = "13iwi2mxrr9xkb086yx7rgrrhk77fkk68vvzc9ixjv70bpgnxj54";
-    aarch64-linux = "1wq07xihpilny647zy5cfq9wk5g8b695q0gsss692ba5igvkv1y7";
-    x86_64-darwin = "0i27ziy4d2pg025j6g9nigpq8lpm6wz97iq72045kh415klrwpgs";
-    aarch64-darwin = "18048xchqnb2li2wcrzcgx8d85iy0mdwd8qdamjsfirjmaijlv42";
+    i686-linux = "1ml7kz3v5d70s2gqb9cc84wbvh22mf0l7jrdvcqkfrv9f6c3i9v9";
+    x86_64-linux = "0xh3is3sk4llm0mlm88sz8pvc935xny48r3pacl45rcmzzlcqspv";
+    armv7l-linux = "07fmhiwgszijdpqq49zv92f5m8ba79wpv6d8lfisvbvarjhb3dyk";
+    aarch64-linux = "089q0dqlwr1f33s1d99qfbi6hc4am6qpfg2zk5jffhkyg6cz0pir";
+    x86_64-darwin = "00ksqwapg6vwi4i08bdjcc5rk9kjv5nwxr84p516k4wi0z0kdp9k";
+    aarch64-darwin = "1bcs3lc9f837d3v08mjq1wkd3nwkk1ry34i91hfvmjs6b8acc6f7";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.1/url2anki_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.1/url2anki_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.1/url2anki_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.1/url2anki_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.1/url2anki_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.1/url2anki_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.2/url2anki_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.2/url2anki_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.2/url2anki_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.2/url2anki_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.2/url2anki_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/url2anki/v1.4.2/url2anki_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "url2anki";
-  version = "1.4.1";
+  version = "1.4.2";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
