@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0916x2vbzhd8xjkc1xgbgi2lid0hnjbc3iw2n1x06qkx5b5d4n72";
-    x86_64-linux = "14hsh716vh2vharncjm95w02h9ffd99dr49rzdj2dlqy309gwawg";
-    armv7l-linux = "0c7fn80ppxr5h4sb9qh4mj1mc03xqiz0d10cb54q87yngyi2mk1h";
-    aarch64-linux = "0fl3q2icc7gdb52lq2vzhp8idm9n1kyq8q5zq7d1cgyjqrb48as5";
-    x86_64-darwin = "04xbbqb87fxr16x36ymybvghs0x4l3js9cskmnjfma8s10x84cxh";
-    aarch64-darwin = "17qncm9nnyd1jj918n4hvvlvm99g5qi0bnb85z3k8kck6lr0x74j";
+    i686-linux = "1ld848vyqcdv38pj07z64iwn8bd54zwzixchd4752s78kl1zgljk";
+    x86_64-linux = "1j4b9xb36an8d2ifri8varlvyp2p370sklsfmd86zbci1yi1py56";
+    armv7l-linux = "1lkwbh87mmz5vyzhm9zznp4h9nizaqmdxx88xql30sng799xzn6j";
+    aarch64-linux = "06b6y2xgm8bchcyl7nykvbdahn5wqg753y262x8gabw7dcq6li5c";
+    x86_64-darwin = "012jyzs7xr7yf6iic5zjzdc98w2xkryshckbfp6fac8ld3llbkrm";
+    aarch64-darwin = "047c91qdb19r5k4v79wdal38mmqf6ai35nylq4h2f87ydv4qkx9q";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.0/ghreleases2rss_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.0/ghreleases2rss_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.0/ghreleases2rss_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.0/ghreleases2rss_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.0/ghreleases2rss_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.0/ghreleases2rss_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.1/ghreleases2rss_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.1/ghreleases2rss_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.1/ghreleases2rss_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.1/ghreleases2rss_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.1/ghreleases2rss_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/ghreleases2rss/v1.4.1/ghreleases2rss_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "ghreleases2rss";
-  version = "1.4.0";
+  version = "1.4.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
