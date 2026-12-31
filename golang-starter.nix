@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0a2vqm3islm0m9x54nmid3p469mbhmmv51nxlc94mbqgwnakqpcr";
-    x86_64-linux = "0gg5wiad7g2j680cc9cfajvxckq8b3vdk426yc78iikjmj06ri7s";
-    armv7l-linux = "13448j3awqwp8mm2injcxf5lngkjk3pzkan09snniwbds9869xs6";
-    aarch64-linux = "0yqs8mjhwmb2nlw4pdb5j1i9q24lly3yr84cdyxid1ks61a8s4xz";
-    x86_64-darwin = "12m1y7yzw1lhv73d39hg7q2a0k8dfhp9ssnsa46igx4qnhvl19rc";
-    aarch64-darwin = "0vmf44kjyv6xdsdxqzmc2bvh6qw60x6zppxgaxjajgpp4yzrq2nr";
+    i686-linux = "168xjvxxc3qja6bz6rfxn7zpcix67h9hlr3q5vxkpapivg31mjd6";
+    x86_64-linux = "1byf4ljyi77gb8xjrn2plzdcx6x0lawmjpwrgj6ddzqvvwzrs86s";
+    armv7l-linux = "05agvqqbs3xlmrj0vbpnh5cki19pssvbgzbly073a73jx233b29x";
+    aarch64-linux = "1s8xpyrr0i5ywkp88ndabiaf5lpjb4da860b366iql47yk38s7dh";
+    x86_64-darwin = "0zif8v3h0gw2jvjqbvdf5nam49bd37xkl74gljg6fir3jppdijjk";
+    aarch64-darwin = "19xsxb83167adjjxnh2q55x9dp330cakwy0vwr344wawb0plii5n";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.0/golang-starter_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.0/golang-starter_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.0/golang-starter_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.0/golang-starter_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.0/golang-starter_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.0/golang-starter_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.1/golang-starter_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.1/golang-starter_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.1/golang-starter_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.1/golang-starter_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.1/golang-starter_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/golang-starter/v1.6.1/golang-starter_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "golang-starter";
-  version = "1.6.0";
+  version = "1.6.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
