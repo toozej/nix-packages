@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "04i1bpglv5ydsfldsxm7nf6yvg8smybmrf0lrngmbg8wzyhya8in";
-    x86_64-linux = "0vwfsdm4rzfarrf25zxrl418gp8m59gjln9kh6xrl4f8v9738a1l";
-    armv7l-linux = "1ifljgxm1bh6ncyj4i38dnyrwg0f4b1713mhspljv1mrh14gk183";
-    aarch64-linux = "1myzgb1yv8nq1p6y8bqilrfhaqj1kibgrm966k249ihn3ir8nj55";
-    x86_64-darwin = "0zgd1yjwhl3wyqcgszd314phlc6nyvfrx13fm2adn4hj21p7xvj5";
-    aarch64-darwin = "1k02sqpvxrl4x1i73yg1aa8gfm8dzlxr335p9sjwswcg4wwqg8wi";
+    i686-linux = "1gla4sa84bxbw5qca7a2gq3zfx5irb8slh6vk2dkkvky1wix9w0m";
+    x86_64-linux = "1c8ycfn70h5bkfb0rn9vy6c9f6rb091v8l8bvimzzff3bxnagisk";
+    armv7l-linux = "127sngzy260ll9s8w4wqrhp5zafxzalkf75vby62x420n0b1n177";
+    aarch64-linux = "0wx8n2q44kv9icg8x3myalm6f1p9hc0bnpnwkk591srqqh6wpffy";
+    x86_64-darwin = "1mik1a4jy9znxy65zcqh5agx85ciq6jjih59mnzz7b2y7vnvzpiq";
+    aarch64-darwin = "1bgzxf4vdcv0a67z2k2jrk18c7kiqjv8kwwkaj0ri2li3z9h8nf9";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.0/gotts-it_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.0/gotts-it_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.0/gotts-it_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.0/gotts-it_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.0/gotts-it_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.0/gotts-it_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.1/gotts-it_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.1/gotts-it_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.1/gotts-it_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.1/gotts-it_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.1/gotts-it_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/gotts-it/v1.4.1/gotts-it_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "gotts-it";
-  version = "1.4.0";
+  version = "1.4.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
