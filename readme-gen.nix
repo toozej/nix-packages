@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "1n6jcqx5bw04s5vcr6i235mjarwgx5mjrndixi9aw5fhc8qsfzgq";
-    x86_64-linux = "0a77p55wwzblpjmp8rdk4i5g3firib4w8y1z1bixcyxxx5hhnavx";
-    armv7l-linux = "1101dvlx0lws6a8pf4kjy4r1ygap9c3s15xmm5rdmicmj65g4hza";
-    aarch64-linux = "1vx4gx11y2q2pgcgf54gwa5069n0r5v6vygqyn7qv7h1wmzb2hsp";
-    x86_64-darwin = "008ck38ykd31iha7ircgrpq6rhgr2g44xjjqm3ihbzzbi5rcmf2m";
-    aarch64-darwin = "0amljcmlxgs476dp6ilpca6b051p00fjrh9wzwv1qa4n1d86s7rw";
+    i686-linux = "11gxh8q8lqnxk7fr8khnapikiaaxv7by5mx2k70a2xsyvm1gvc8p";
+    x86_64-linux = "0ydg17xv937wnhra14bxpk965k91fqv0bdb7aqld4ab16nl4kf0k";
+    armv7l-linux = "0335dm3pmp5pv24x2y0k5qijwp7iqvyjaii3m2rgiw4izg4cnx0j";
+    aarch64-linux = "0hb27b2qf837vdzgzc397669c29bhcfvxghn1clv77w5h141ny9s";
+    x86_64-darwin = "11rp4bxf8qa3zr5zcwhimzx713cshdj3k1sl4pxvnwkp8c6hx0m8";
+    aarch64-darwin = "136h97903iwmcarrrp427jlr88i1811lhshgi2r8qsbhs7dkh71j";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.1/github-readme-gen_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.1/github-readme-gen_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.1/github-readme-gen_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.1/github-readme-gen_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.1/github-readme-gen_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.1/github-readme-gen_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.2/github-readme-gen_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.2/github-readme-gen_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.2/github-readme-gen_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.2/github-readme-gen_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.2/github-readme-gen_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/github-readme-gen/v1.1.2/github-readme-gen_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "readme-gen";
-  version = "1.1.1";
+  version = "1.1.2";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
