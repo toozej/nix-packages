@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0xam9256waxa61ykgaq0ybdqqlzpsrb1026ikqmn3pd8hf8dc39r";
-    x86_64-linux = "1fppvffqld4px68mgfpw6k3dfb2sbx10y24akg8d5bbw5m8cl51h";
-    armv7l-linux = "1ky4mvm7s99sxdqrszxs1d6lch82i92aqjkcdsbv60vcqaj9b719";
-    aarch64-linux = "1vddszdd0yivr2v156z8n1821lv3fy688y98q5vqgsynxpwwyr7g";
-    x86_64-darwin = "0lby6y3817cig55m4fmixqa4an5h2zaydw3kl94d8ay9h32p8yzq";
-    aarch64-darwin = "1rif9a13dnf9aj1bacrh1wwa5c1l0bra96f17ff9pxj3f7g5wak4";
+    i686-linux = "1lsv7q0ms17m8vlg7idrg6mqbp375qgaxh38220809nbxnxidqpg";
+    x86_64-linux = "12c9wsry9b0b551m8a6hipr8c805pks47bas4z30aggd1g885yh5";
+    armv7l-linux = "1cwi7pdn3v6a42si3qbrj34n06025kmdhwnaawbl9v05r11r7pm1";
+    aarch64-linux = "159ibzm45cjv9rahfk5a9776sxzsbnxkvna3wl5rm88c28qz8a7b";
+    x86_64-darwin = "0q6qj9yyy4cpsh9bn3hmvkykzv9pdlkq4sy3ljbmgz548lzc1qfp";
+    aarch64-darwin = "1as79bs12a9lsa150iwc49lp0spj61i3zm71ba28lk8lc5hxs0nv";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.1/kmhd2playlist_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.1/kmhd2playlist_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.1/kmhd2playlist_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.1/kmhd2playlist_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.1/kmhd2playlist_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.1/kmhd2playlist_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.2/kmhd2playlist_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.2/kmhd2playlist_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.2/kmhd2playlist_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.2/kmhd2playlist_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.2/kmhd2playlist_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/kmhd2playlist/v1.4.2/kmhd2playlist_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "kmhd2playlist";
-  version = "1.4.1";
+  version = "1.4.2";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
