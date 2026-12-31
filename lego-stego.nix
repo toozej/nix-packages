@@ -9,26 +9,26 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    i686-linux = "0m8gj3aikshgb9hbdbgg2swysgy8mpn2qsbb9kb40vrg4xd5w61c";
-    x86_64-linux = "0gyidmyci0mcj34qm1z2bcgd2xaw3ms2nm6nlhpyfgxqq2vjrzxc";
-    armv7l-linux = "060kb8sx59zmhdg7264yf026p0smqfn3ppi5yvfvgvwdar1b313i";
-    aarch64-linux = "0nj7kjiy9h9mzkghqag4jcdiyg5w9i11v3x33gd3lwx5gll36bgd";
-    x86_64-darwin = "0yr7xghkiydawa9145ygqnq9mwba4qilch5iw0jzp0wvj0wx6pqs";
-    aarch64-darwin = "1m0l2kk4hf4q89m0mgb21jvqachkb32px9hsxv5m4rg47mdljjks";
+    i686-linux = "0sdilikyhk8i23wy17islpq1855p5p0402hvi9srih5vms930l1x";
+    x86_64-linux = "0y2lx86g33w59mmcpsqqc5gq9sq7miylxs6v2v7z5qyjb7nwm4ac";
+    armv7l-linux = "0gq4map20a2n8kj52s2lsiq47l8q1rvhr86mryrqq60777kdfnfv";
+    aarch64-linux = "1abwm6v9h2x0yq6qxri7gylyfxbziz8s99lw893y8sywiqgxvx46";
+    x86_64-darwin = "08z15335a3mxbk3xn1ayy96qzr4gl48npnafvv5v0sb7vpgkd7k4";
+    aarch64-darwin = "1vl3hlbcynry3kyp77zi0g2ysxrc13wkx0frz66yh84z3ad0xi6r";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.1/lego-stego_Linux_i386.tar.gz";
-    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.1/lego-stego_Linux_x86_64.tar.gz";
-    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.1/lego-stego_Linux_arm.tar.gz";
-    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.1/lego-stego_Linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.1/lego-stego_Darwin_x86_64.tar.gz";
-    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.1/lego-stego_Darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.2/lego-stego_Linux_i386.tar.gz";
+    x86_64-linux = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.2/lego-stego_Linux_x86_64.tar.gz";
+    armv7l-linux = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.2/lego-stego_Linux_arm.tar.gz";
+    aarch64-linux = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.2/lego-stego_Linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.2/lego-stego_Darwin_x86_64.tar.gz";
+    aarch64-darwin = "https://github.com/toozej/monogo/releases/download/apps/lego-stego/v0.4.2/lego-stego_Darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "lego-stego";
-  version = "0.4.1";
+  version = "0.4.2";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
